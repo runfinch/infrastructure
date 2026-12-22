@@ -11,6 +11,7 @@
     "experimentalDecorators": true,
     "strictPropertyInitialization": false,
     "resolveJsonModule": true,
+    "isolatedModules": true,
     "outDir": "./dist",
   },
   "exclude": [
